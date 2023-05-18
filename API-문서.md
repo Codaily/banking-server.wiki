@@ -9,8 +9,6 @@
         - 이러한 상황의 동시성 문제를 해결
     - 계좌 이체가 완료된 이후에는 알람 전송
         - 알람은 따로 서버가 있다고 가정하고 외부 API를 호출하는 Mocking 로직 작성
-        - 예시 : numbleAlarmService.notify(userId, message);
-            - 실제 동작 : Thread.sleep(500);
     - 점검 시간 내 송금 내역은 배치 이용
 - 계좌 조회 API (내 계좌만 조회 가능)
 - 모임 통장 API
