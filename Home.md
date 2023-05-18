@@ -1,3 +1,6 @@
-Welcome to the banking-server wiki!
+# 구현 내용
 
-[회의록](https://github.com/Codaily/banking-server/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* 회원 관리
+* 계좌 개설 및 이체
+* 친구 추가
+* 모임 통장
